@@ -31,7 +31,7 @@ server:
         ignoreCertErrors: false # If set to true, certificate errors will be ignored. E.g. self-signed certificates will be accepted
         backend:
           - path: /odata
-            url: https://07b3e529trial-dev-sodls-dsm-one-srv.cfapps.us10-001.hana.ondemand.com
+            url: https://c38cc8e2trial-dev-learnhana-srv.cfapps.ap21.hana.ondemand.com/
             destination: HANA_EVR
     - name: sap-fe-mockserver
       beforeMiddleware: csp

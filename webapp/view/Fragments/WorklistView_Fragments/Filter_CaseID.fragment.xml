@@ -8,11 +8,11 @@
 		search=".onSearch"
 		confirm=".onDialogClose"
 		cancel=".onDialogClose"
-		items="{path: '/IaAgpBGuf18Nhefc', sorter: [{path: 'CASEMGR_NAME', ascending: 'true'}]}"
+		items="{path: '/oiiuruiyiurgj', sorter: [{path: 'EMPNM', ascending: 'true'}]}"
 >
 		<StandardListItem
-			title="{CASEMGR_NAME}"
-			description="{CASEMGR_ID}"
+			title="{EMPNM}"
+			description="{EMPID}"
 			iconInset="false"
 			type="Active" />
 	</SelectDialog>

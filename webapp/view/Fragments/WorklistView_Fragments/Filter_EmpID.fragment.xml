@@ -7,7 +7,7 @@
 		search=".onSearch"
 		confirm=".onDialogCloseEmp"
 		cancel=".onDialogClose"
-		items="{path: '/eshqzq378nwvnev6', sorter: [{path: 'EMPNM', ascending: 'true'}]}"
+		items="{path: '/oiiuruiyiurgj', sorter: [{path: 'EMPNM', ascending: 'true'}]}"
 >
 		<StandardListItem
 			title="{EMPNM}"

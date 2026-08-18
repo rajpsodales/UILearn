@@ -23,7 +23,7 @@
 			singleContainerFullSize="false" >
 			<f:content>
                 <Label text="Claim Type" design="Bold"> </Label>
-                <ComboBox  selectedKey="{oGlobalModel>/oClaimDetails/CLMTY}" items="{path:'/YXaE0ghvuhx14QTh' , filters:[{path : 'TYVAL', operator:'EQ' , value1 : 'MSDMTY1' },{path : 'UNQID', operator:'NE' , value1 : '2' }]}">
+                <ComboBox  selectedKey="{oGlobalModel>/oClaimDetails/CLMTY}" items="{path:'/yweuiyruiweyr' , filters:[{path : 'TYVAL', operator:'EQ' , value1 : 'MSDMTY1' },{path : 'UNQID', operator:'NE' , value1 : '2' }]}">
     
                             <core:Item  key="{UNQID}" text="{TXVAL}" />
                 </ComboBox>

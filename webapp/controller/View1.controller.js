@@ -38,9 +38,9 @@ sap.ui.define([
             var oGlobalCaseDetail = oEvent.oSource._oSelectedItem.getBindingContext().getObject();
 
 
-            oGlobalModel.setProperty('/oClaimDetails/CASMG', oGlobalCaseDetail.CASEMGR_NAME);
-            oGlobalModel.setProperty('/oClaimDetails/CASMID', oGlobalCaseDetail.CASEMGR_ID);
-            oGlobalModel.setProperty('/oClaimDetails/CASMGREMAIL', oGlobalCaseDetail.CASEMGR_EMAIL);
+            oGlobalModel.setProperty('/oClaimDetails/CASMG', oGlobalCaseDetail.EMPNM);
+            oGlobalModel.setProperty('/oClaimDetails/CASMID', oGlobalCaseDetail.EMPID);
+            oGlobalModel.setProperty('/oClaimDetails/CASMGREMAIL', oGlobalCaseDetail.EMAIL);
         },
         onValueHelpRequestEmp: function () {
             if (this._valueHelpDialogEmpId) {
